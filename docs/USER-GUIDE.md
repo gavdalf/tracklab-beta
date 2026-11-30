@@ -1,4 +1,4 @@
-# TrackLab 0.6.5 beta: user guide
+# TrackLab 0.6.6 beta: user guide
 
 AI-assisted tracking inside Nuke, running on your Mac's own GPU. Nothing is sent over the internet.
 

@@ -41,9 +41,9 @@ Everything runs locally on your Mac's GPU. Nothing is uploaded anywhere.
 
 ## Download
 
-**[⬇ Download TrackLab 0.6.5 beta for Mac (Apple Silicon, 2.9 GB)](https://huggingface.co/Kyloe18/tracklab-beta/resolve/main/TrackLab-0.6.5-3d-arm64.pkg)**
+**[⬇ Download TrackLab 0.6.6 beta for Mac (Apple Silicon, 2.9 GB)](https://huggingface.co/Kyloe18/tracklab-beta/resolve/main/TrackLab-0.6.6-3d-arm64.pkg)**
 
-SHA-256: `b682f7e2208dea4a97e484e3ab882f6c51e7ff445a9f12b7d93c783972551680`
+SHA-256: `3a2eb205139e88975a575035ec954e9e6df6ddbce58b62809f2cb132cb801d97`
 
 The download is large because it includes the AI models. All releases and their notes are on the
 [Releases page](../../releases).
@@ -52,11 +52,8 @@ The download is large because it includes the AI models. All releases and their 
 
 1. **Quit Nuke.**
 2. Double-click the downloaded `.pkg` file.
-3. **macOS will probably block it the first time,** because this beta isn't signed by Apple yet. If it does:
-   1. Click **Done**.
-   2. Open **System Settings → Privacy & Security**.
-   3. Scroll down to the message about TrackLab and click **Open Anyway**.
-   4. Confirm with your password or Touch ID.
+3. The installer is signed and notarised by Apple, so macOS opens it normally. (0.6.5 wasn't: if you were blocked
+   before, download 0.6.6 again.)
 4. Follow the installer. It installs for your user only, into `~/Library/Application Support/TrackLab`, and adds one
    marked block to `~/.nuke/init.py`. The rest of that file is left alone.
 5. Start Nuke. A **TrackLab** menu appears in the menu bar.
