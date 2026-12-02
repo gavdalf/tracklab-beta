@@ -8,7 +8,7 @@ Made by **Gavin Whittaker**.
 
 [![Watch the TrackLab showcase](images/showcase.jpg)](https://youtu.be/_RL8ipZGIsY)
 
-**Watch:** [Showcase (1:33)](https://youtu.be/_RL8ipZGIsY) · [Narrated demo (3:05)](https://youtu.be/MpX2XzgC_3g)
+**Watch:** [Showcase (1:33)](https://youtu.be/_RL8ipZGIsY) · [Narrated demo (3:05)](https://youtu.be/MpX2XzgC_3g) · [Tutorial: Gaussian splats, start to finish (4:49)](https://youtu.be/QibGtBuPHrA)
 
 ---
 
@@ -20,13 +20,15 @@ Made by **Gavin Whittaker**.
   cloud, an undistort and redistort pair for the lens, and a scene to render through.
   - After the solve you can set the ground, place cards on walls and roofs, and set the origin and scale. A check grid
     shows on the plate.
-  - Make splat trains a Gaussian splat of the shot in about a minute.
+  - Make splat trains a Gaussian splat of the shot in about a minute. [Watch the tutorial](https://youtu.be/QibGtBuPHrA).
 - **Surface tracking.** Draw a roto around a surface on one frame and press Track. Whatever you paint or place on that
   frame then sticks to the surface for the whole shot.
   - Flat surfaces (a wall, a screen, a sign) give a CornerPin.
   - Surfaces that bend (a face, skin, cloth) give an STMap for each frame.
   - Plug any matte into the Matte input, for example a key, a roto or a Matte Hatter matte, and the patch sits behind
     hands and hair.
+  - Prefer ordinary nodes? Create CornerPin and Create STMap setup build a stabilise, paint, restore round trip
+    beside the node, held still on any frame you choose. Every press makes a new numbered set.
 
 Everything runs locally on your Mac's GPU. Nothing is uploaded anywhere.
 
@@ -41,9 +43,9 @@ Everything runs locally on your Mac's GPU. Nothing is uploaded anywhere.
 
 ## Download
 
-**[⬇ Download TrackLab 0.6.6 beta for Mac (Apple Silicon, 2.9 GB)](https://huggingface.co/Kyloe18/tracklab-beta/resolve/main/TrackLab-0.6.6-3d-arm64.pkg)**
+**[⬇ Download TrackLab 0.6.7 beta for Mac (Apple Silicon, 2.9 GB)](https://huggingface.co/Kyloe18/tracklab-beta/resolve/main/TrackLab-0.6.7-3d-arm64.pkg)**
 
-SHA-256: `3a2eb205139e88975a575035ec954e9e6df6ddbce58b62809f2cb132cb801d97`
+SHA-256: `e7847e4b66b69afdc0d918d854a118683f6bf9abb8943455c7ad6b83827badcf`
 
 The download is large because it includes the AI models. All releases and their notes are on the
 [Releases page](../../releases).
@@ -53,7 +55,7 @@ The download is large because it includes the AI models. All releases and their 
 1. **Quit Nuke.**
 2. Double-click the downloaded `.pkg` file.
 3. The installer is signed and notarised by Apple, so macOS opens it normally. (0.6.5 wasn't: if you were blocked
-   before, download 0.6.6 again.)
+   before, download the latest again.)
 4. Follow the installer. It installs for your user only, into `~/Library/Application Support/TrackLab`, and adds one
    marked block to `~/.nuke/init.py`. The rest of that file is left alone.
 5. Start Nuke. A **TrackLab** menu appears in the menu bar.
