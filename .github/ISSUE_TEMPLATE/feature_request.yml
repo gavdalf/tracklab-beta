@@ -1,0 +1,14 @@
+name: Feature request
+description: An idea or improvement for TrackLab
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why? What would it help with in your work?

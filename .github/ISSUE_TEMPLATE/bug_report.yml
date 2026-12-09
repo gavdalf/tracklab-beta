@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in TrackLab isn't working as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead. Screenshots help.
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which part of TrackLab?
+      options:
+        - 2D tracker
+        - Surface tracking
+        - Camera solve
+        - Make splat
+        - Installing or uninstalling
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: TrackLab version
+      placeholder: "0.6.7"
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Mac, memory, macOS and Nuke version
+      placeholder: "MacBook Pro M3 Max, 64 GB, macOS 26.1, Nuke 17.0v4"
+    validations:
+      required: true
+  - type: input
+    id: frame
+    attributes:
+      label: Frame and Status line
+      description: The frame it happened on and what the node's Status line said, if anything.
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Workaround (if you found one)
