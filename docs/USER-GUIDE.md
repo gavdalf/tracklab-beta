@@ -1,4 +1,4 @@
-# TrackLab 0.6.7 beta: user guide
+# TrackLab 0.6.8 beta: user guide
 
 AI-assisted tracking inside Nuke, running on your Mac's own GPU. Nothing is sent over the internet.
 
@@ -16,6 +16,10 @@ AI-assisted tracking inside Nuke, running on your Mac's own GPU. Nothing is sent
 
 ## Where it goes
 Everything is in your own Library folder, `~/Library/Application Support/TrackLab`: the engine and its Python, the models and the Nuke plugin. One marked block in `~/.nuke/init.py` tells Nuke where to find it; the rest of that file is left as it is.
+
+## Cache folder
+
+While a job runs, TrackLab keeps its temporary files (the exported frames, the frame store and the logs, several GB for a long shot) in a cache folder, and deletes them when Nuke quits. By default that is a TrackLab folder inside the disk cache set in Nuke's Preferences (Performance > Caching > disk cache), so if you have pointed Nuke's cache at a fast drive, TrackLab follows it; if that is left at Nuke's own default, it is `~/Library/Caches/TrackLab`. To use another folder for one node, set Cache folder under Advanced on its TrackLab tab (it is saved with the script; leave it empty for the default). To set one for everyone, add a line like `nuke.knobDefault("TrackLab.tl_cache", "/Volumes/Fast/TrackLab")` to init.py or menu.py. Finished results (tracks, solves, point clouds, surface files and splats) are not cache and stay where they are.
 
 ## 2D tracking
 1. Start Nuke. There is a TrackLab menu in the menu bar.

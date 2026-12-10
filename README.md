@@ -39,13 +39,13 @@ Everything runs locally on your Mac's GPU. Nothing is uploaded anywhere.
 | Mac | Apple Silicon (M1 or later), macOS 14 or later |
 | Nuke | Nuke 17 for everything. Nuke 14.1 runs the 2D tracking and surface tracking only. |
 | Memory | 16 GB is enough for 2D tracking. Surface tracking and the camera solve need about 14 to 20 GB free, so **32 GB or more** is recommended. TrackLab checks before each job and tells you if there isn't enough. |
-| Disk | About 4 GB for the install, plus a few GB of temporary cache while a job runs (up to about 15 GB for a long 4K shot) |
+| Disk | About 4 GB for the install, plus a few GB of temporary cache while a job runs (up to about 15 GB for a long 4K shot). It follows the disk cache in Nuke's Preferences, or set **Cache folder** under Advanced ([details](docs/USER-GUIDE.md#cache-folder)) |
 
 ## Download
 
-**[⬇ Download TrackLab 0.6.7 beta for Mac (Apple Silicon, 2.9 GB)](https://huggingface.co/Kyloe18/tracklab-beta/resolve/main/TrackLab-0.6.7-3d-arm64.pkg)**
+**[⬇ Download TrackLab 0.6.8 beta for Mac (Apple Silicon, 2.9 GB)](https://huggingface.co/Kyloe18/tracklab-beta/resolve/main/TrackLab-0.6.8-3d-arm64.pkg)**
 
-SHA-256: `e7847e4b66b69afdc0d918d854a118683f6bf9abb8943455c7ad6b83827badcf`
+SHA-256: `cf87f5ea54de853c1683cba17a9bf3306e2fe6e163887d0b6f9dafff014d0433`
 
 The download is large because it includes the AI models. All releases and their notes are on the
 [Releases page](../../releases).
