@@ -43,9 +43,9 @@ Everything runs locally on your Mac's GPU. Nothing is uploaded anywhere.
 
 ## Download
 
-**[⬇ Download TrackLab 0.6.8 beta for Mac (Apple Silicon, 2.9 GB)](https://huggingface.co/Kyloe18/tracklab-beta/resolve/main/TrackLab-0.6.8-3d-arm64.pkg)**
+**[⬇ Download TrackLab 0.6.9 beta for Mac (Apple Silicon, 2.9 GB)](https://huggingface.co/Kyloe18/tracklab-beta/resolve/main/TrackLab-0.6.9-3d-arm64.pkg)**
 
-SHA-256: `cf87f5ea54de853c1683cba17a9bf3306e2fe6e163887d0b6f9dafff014d0433`
+SHA-256: `295a24f7465c5e199f594f198f4da47f3cbabc8a6df8647d1c2ac1ec9e28da08`
 
 The download is large because it includes the AI models. All releases and their notes are on the
 [Releases page](../../releases).
